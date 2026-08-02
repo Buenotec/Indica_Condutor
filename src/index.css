@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom CSS for perfect printing of the driver form */
+@media print {
+  /* Hide every element on the page */
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  
+  body * {
+    visibility: hidden !important;
+  }
+  
+  /* Show only the form container and its contents */
+  #physical-form-preview,
+  #physical-form-preview * {
+    visibility: visible !important;
+  }
+  
+  /* Reposition form to take full page space on print without borders or shadows */
+  #physical-form-preview {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  /* Hide the print-specific watermark label during actual print */
+  .print\:hidden {
+    display: none !important;
+  }
+}
+

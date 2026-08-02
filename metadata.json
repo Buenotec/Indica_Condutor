@@ -1,0 +1,8 @@
+{
+  "name": "Indica Condutor_1.2",
+  "description": "Sistema web interativo para automatizar o preenchimento de formulários de indicação de condutor infrator com base em planilhas do Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
